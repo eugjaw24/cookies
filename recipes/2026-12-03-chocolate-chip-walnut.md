@@ -1,6 +1,6 @@
 # Chocolate Chip Walnut
 
-*Date:* 2026-12-03 · *Base:* Vanilla · *Yield:* ~12 cookies at 150–180 g
+*Date:* 2026-12-03 (method updated 2026-12-27) · *Base:* Vanilla · *Yield:* 18 cookies at 3.6-3.8 oz (102-108 g)
 *Request:* "one chocolate chip walnut that uses the base cookie"
 
 The original cookie from the handwritten card: base dough unchanged, 450 g chocolate + 165 g walnuts.
@@ -46,22 +46,48 @@ The original cookie from the handwritten card: base dough unchanged, 450 g choco
 
 ## Method
 
-1. Toast walnuts at 350 °F for 8–10 min; cool completely, then chop roughly.
-2. Whisk cake flour, AP flour, salt, cornstarch, and baking soda.
-3. Beat cold cubed butter with brown and white sugar only until combined. Don't cream it until fluffy.
-4. Add eggs and yolks one at a time, just to combine.
-5. Add dry ingredients on low until barely combined; fold in chocolate and walnuts.
-6. Portion into craggy 150–180 g balls; keep them tall and rough, never smoothed round.
-7. Freeze solid (at least 1 hour chilled, ideally frozen).
-8. Bake from cold at 420 °F (215 °C) for 11–12 min, until edges are set and the center still
-   looks underdone.
-9. Cool on the tray; they finish setting as they rest.
+1. Toast walnuts at 350 °F for 8-10 min; cool completely, then chop roughly.
+2. Cut butter into ½ inch cubes and chill until firm, 10-15 min.
+3. Whisk cake flour, AP flour, salt, cornstarch, and baking soda.
+4. With the paddle, mix butter with brown and white sugar on low for 30 sec, then medium-low for
+   60-90 sec, scraping once. Stop at a thick, clumpy paste with no butter bigger than a small pea.
+   Never pale or fluffy. The times are estimates, so go by the look.
+5. With the mixer on low to medium-low, add the dry ingredients one spoonful at a time until all in.
+   Stop, scrape the bowl, and break up any butter bigger than a small pea before adding eggs.
+6. On low, drop in the eggs and yolks one at a time, mixing each only until it mostly disappears.
+   Stop as soon as the dough clumps together.
+7. Fold in chocolate and walnuts by hand, only until evenly spread. Press loose crumbs onto the
+   dough; never knead.
+8. Gently gather into 4-5 large portions, without kneading, and chill 15-20 min.
+9. Weigh out 18 loose, craggy 3.6-3.8 oz (102-108 g) balls; keep them tall and rough, never smoothed
+   round. Tuck visible butter inside or patch it with a pinch of dough, especially underneath.
+10. Chill the balls 60-90 min in the fridge, until firm all the way through. Both mix-ins are low
+    spread risk, so freezing isn't needed.
+11. Bake from cold at 420 °F (215 °C) for 11 min, or 12 min straight from the fridge, until edges are
+    set and the center still looks underdone.
+12. Cool on the tray; they finish setting as they rest. If a thin butter edge forms, let the cookie
+    firm up, then gently trim it. Don't push it in while hot, or the cookie crumbles.
 
-## Watch on first bake
+## Watch on next bake
 
-- This is the reference cookie. If it spreads, the cause is technique (butter too soft, balls
-  not frozen, or the oven running cool), not the recipe. Fix those before changing any numbers.
+- **Leaking butter.** The smaller cubes, lump check and covered butter are not yet baked. If a thin,
+  crispy edge still forms, break the butter up more in steps 4 and 5 before changing anything else.
+- This is the reference cookie. If it spreads, the cause is technique (butter too soft, balls not
+  cold enough, or the oven running cool), not the recipe. Fix those before changing any numbers.
 
 ## Bake notes
 
-<!-- Fill in after baking: date, bake time that worked, what to change next time. -->
+**Baked 2026-12-25. Excellent flavor and texture,** with no bread-like quality.
+
+- **Size:** 18 balls at 3.6-3.8 oz (102-108 g).
+- **Mixing:** butter and sugars, then the dry ingredients a spoonful at a time, then eggs one at a
+  time, then the mix-ins, only enough to incorporate.
+- **Chill:** 4-5 large portions for 15-20 min, then the formed balls for 90 min in the fridge. No
+  freezing.
+- **Bake:** 420 °F for 11 min. The first batch took 12 min because it went straight from the fridge
+  to the oven.
+- **Only problem:** large butter pockets leaked and made a very thin, crispy edge on some cookies.
+  Others baked into perfect mounds. The butter pieces were probably too big.
+- **Tried:** nudging the edge in with a spatula while hot made the cookie crumble. Trimming it worked.
+- **Changed after this bake:** the yield and method above now use this technique plus the butter fix.
+  The ingredient amounts are the same.
