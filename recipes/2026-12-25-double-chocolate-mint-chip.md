@@ -90,4 +90,12 @@ This version treats the mint chips like white chocolate and uses fewer of them (
 
 ## Bake notes
 
-<!-- Fill in after baking: date, bake time that worked, what to change next time. -->
+**Baked 2026-12-25. Nearly perfect:** no spread, large mounds.
+
+- **Changed from the method above:** 18 balls instead of 12 (3.6-3.8 oz, 102-108 g each). Mixed butter
+  and sugars, then the dry ingredients a spoonful at a time, then eggs one at a time, then the chips.
+- **Chill:** 90 min in the fridge after forming the balls. No freezing.
+- **Bake:** a test batch first, at 420 °F for 12 min, to check for spread. It didn't spread.
+- **Only problem:** butter leaked during the bake, most likely from butter pieces that were too big.
+- **Next time:** keep the formula. Cut the butter into ½ inch cubes, break up any lumps bigger than a
+  small pea before adding the eggs, and cover visible butter when forming the balls.
