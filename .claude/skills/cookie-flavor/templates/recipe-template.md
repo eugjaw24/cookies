@@ -56,7 +56,7 @@ the weight, or the cookies will spread. Yield without the nut: ~<n> cookies. -->
 4. Add eggs and yolks one at a time, just to combine.
 5. Add dry ingredients on low until barely combined; fold in mix-ins.
 6. Portion into craggy 150–180 g balls; keep them tall and rough. <Stuffing / pressing steps.>
-7. Freeze solid (at least 1 hour chilled, ideally frozen). <Coating step: roll right before baking.>
+7. Chill until very cold and firm all the way through (at least 1 hour; the fridge is fine, freezing is optional). <Coating step: roll right before baking.>
 8. Bake from cold at 420 °F (215 °C) for 11–12 min<, adjusted + reason>, until edges are set and the center
    still looks underdone.
 9. Cool on the tray; they finish setting as they rest.

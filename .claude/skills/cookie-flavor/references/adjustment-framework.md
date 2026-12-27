@@ -41,8 +41,9 @@ The structure of a Levain-style cookie comes as much from method as from the for
 1. **Cold, cubed butter — do not over-cream.** Beat butter and sugars only until combined.
    Fluffy, aerated butter is the enemy of height here.
 2. **Large, craggy dough balls, 150–180 g.** Keep them tall and rough, never smoothed round.
-3. **Chill or freeze the formed balls hard** before baking — at least 1 hour chilled,
-   ideally frozen solid. This is the single biggest defense against spread.
+3. **Chill the formed balls until VERY cold** before baking: at least 1 hour, until firm all the
+   way through. The fridge is fine (the baker has baked the original recipe this way with good
+   results); freezing is optional. Very cold dough is the single biggest defense against spread.
 4. **Bake hot and short, from cold: 420°F (215°C) for 11–12 min** (vanilla and chocolate bases alike). The exterior sets before the center can spread.
 5. **Pull when edges are set but the center still looks underdone.**
 6. **Cool on the tray** — cookies finish setting from residual heat and firm up as they rest.
@@ -106,7 +107,7 @@ No water to fight, so the adjustments are gentler. Typical moves (tune to severi
 - **Baking soda down** — 6 → 5 g (soda promotes spread).
 - **AP flour up slightly** — 275 → 290–295 g to firm the dough.
 - Stronger lever if needed: drop to **1 whole egg + 4 yolks**.
-- Technique still matters most: freeze hard, bake hot.
+- Technique still matters most: very cold dough, hot oven.
 
 ### Mix-in totals
 The base's 615 g of mix-ins (450 chocolate + 165 walnut) was set with mix-ins that don't
@@ -115,9 +116,15 @@ in lower. Optionally bulk back up with a toasted spread-neutral nut, always mark
 with a note to keep the spread-risk mix-in where it is if the nut is left out.
 
 ### Mix-ins that need NO adjustment
-Chocolate chips, peanut butter chips, M&Ms, and nuts are all dry and spread-neutral. Add
-them freely. **Always toast nuts** (350°F, 8–10 min, cool completely) before folding in —
+Chocolate chips, M&Ms, and nuts are all dry and spread-neutral. Add them freely. **Always toast nuts** (350°F, 8–10 min, cool completely) before folding in —
 biggest flavor upgrade, and keeps them crunchy.
+
+### Peanut butter chips: fine in moderation
+Keep to about 250–300 g. That amount worked in Strawberry Peanut Butter, but that dough already had
+anti-spread changes, so start at the low end (250 g) in an unadjusted dough. At a 50/50
+split with chocolate (~307 g each) the baker sees more spread. Likely reason: they are sweet and
+fatty without dark chocolate's structure, so a large amount acts like a mild Cause B. Fix the ratio
+first: about 60/40, e.g. 365 g chocolate + 250 g PB chips (not yet baked). Only then change the dough.
 
 ---
 
@@ -239,7 +246,8 @@ When the baker proposes a new flavor, the skill should:
 4. **Redirect wet ingredients** to a dry form or a frozen stuffed core rather than mixing in.
 5. **Flag the opposite risk** (dryness) when adding thirsty bulk like oats.
 6. **Always toast nuts; always offer salt in teaspoons (Morton kosher default).**
-7. **Preserve technique** every time: cold butter, craggy 150–180 g balls, hard chill/freeze,
+7. **Preserve technique** every time: cold butter, craggy 150–180 g balls, chill until very cold
+   (freezing optional),
    bake from cold at 420°F for 11–12 min, pull underdone, cool on tray.
 8. **Output a clean full recipe in grams**, with teaspoon equivalents for salt (and small
    spice/leavener amounts where helpful), yielding ~12 large cookies.

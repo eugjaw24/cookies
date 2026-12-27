@@ -20,7 +20,7 @@ Every flavor starts from these numbers.
 
 Yield: ~12 large cookies at 150–180 g each (dough alone is ~1,360 g before mix-ins; with 615 g of mix-ins that is ~1,975 g, or 12 × ~165 g).
 
-**Bake:** 420 °F (215 °C) for 11–12 min, from frozen/cold. A high-heat, short bake. The
+**Bake:** 420 °F (215 °C) for 11–12 min, from very cold (fridge is fine, freezing optional). A high-heat, short bake. The
 chocolate base uses the same temperature and time.
 
 ## Chocolate base (from the arrow on the card)

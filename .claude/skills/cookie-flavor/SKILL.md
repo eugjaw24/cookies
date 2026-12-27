@@ -56,8 +56,12 @@ build on it and say so, rather than starting over.
 6. **Size the mix-ins.** The base total of 615 g (450 g chocolate + 165 g walnut) was set with
    mix-ins that don't spread: solid chocolate and nuts. It is a ceiling for spread-neutral
    mix-ins, not a target for every flavor.
-   - **Spread-neutral mix-ins only** (dark/milk chocolate, PB chips, M&Ms, nuts): use up to
+   - **Spread-neutral mix-ins only** (dark/milk chocolate, M&Ms, nuts): use up to
      ~615 g. How to split it between them is a flavor choice.
+   - **Peanut butter chips** are fine at about 250 g, up to 300 g in a dough with
+     anti-spread changes. Don't split them 50/50 with chocolate
+     (~307 g each): the baker sees more spread there. Start around 60/40, e.g. 365 g chocolate +
+     250 g PB chips.
    - **Any mix-in with a spread cause** (white chocolate, caramel chips, toffee, sugar-coated
      dried fruit): keep that mix-in at its proven amount (e.g. white chocolate or caramel
      chips 280–300 g, dried cranberries 200–230 g) and let the total come in lower. Fewer or
@@ -72,7 +76,7 @@ build on it and say so, rather than starting over.
 7. **Show the deltas.** Every number that differs from the base gets a "base → new" note and a
    one-line *why*. The baker wants to understand, not just get numbers.
 8. **Preserve technique** in the method: cold cubed butter, minimal creaming, craggy
-   150–180 g balls, freeze hard, bake from cold at **420 °F for 11–12 min** (vanilla and
+   150–180 g balls, chill until very cold (fridge is fine, freezing optional), bake from cold at **420 °F for 11–12 min** (vanilla and
    chocolate bases alike), pull underdone, cool on tray. Adjust time only when an
    ingredient calls for it (e.g. a frozen stuffed core may need +1 min), and say why.
    Add flavor-specific steps (stuffing cores, rolling in coating right before baking, pressing
