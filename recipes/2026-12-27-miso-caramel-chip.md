@@ -3,7 +3,7 @@
 *Date:* 2026-12-27 · *Base:* Vanilla · *Yield:* ~15 cookies at 3.6-3.8 oz (102-108 g)
 *Request:* "make a miso caramel chip cookie. i'm using the trader joes salted caramel chips"
 
-**Status:** not yet baked. Amounts are estimates from the adjustment framework.
+**Status:** baked, nearly perfect. Next time, try more miso (see Bake notes).
 
 ## Spread diagnosis
 
@@ -91,3 +91,24 @@ so add no salt on the first bake.
 ## Bake notes
 
 <!-- Fill in after baking: date, what happened, what to change next time. -->
+
+### 2026-12-31: dough stage (before baking)
+
+- Dough was slightly wet, but came together fine and wasn't sticky or gooey on the outside. It felt
+  like earlier doughs made with room temperature butter.
+- Made 16 balls at 3.6-3.8 oz (102-108 g): 8 with caramel chips only, 8 with caramel chips and black
+  sesame seeds.
+- Planned chill: 2 hours in the fridge. Actual: more than 2 hours, and overnight for the balls not baked
+  the first day.
+
+### Bake result (recorded 2027-01-01)
+
+- **Result:** nearly perfect bake. Height stayed and spread was very minimal.
+- **Flavor:** very good, but the miso wasn't very pronounced. There was only a very subtle fermented
+  flavor at the end.
+- **Black sesame:** worked very well. Both versions, with and without, were excellent.
+
+**Change next time (not yet baked):** miso 45 → 60 g (≈ 3 tbsp + 1 tsp). Keep everything else the same,
+including no added salt: 60 g of miso has about 1,700 mg sodium, still under the base's 1,950 mg. It adds
+about 7 g more water to a dough that was already slightly wet, so chill at least 2 hours and bake 2 test
+cookies first.

@@ -3,7 +3,7 @@
 *Date:* 2026-12-27 · *Base:* Corn (proposed, not yet baked) · *Yield:* ~13 cookies at 3.6-3.8 oz (102-108 g): ~6 plain, ~7 pecan
 *Request:* "I want to make a 'corn' cookie using corn meal"
 
-**Status:** test recipe. If it bakes well, this becomes the "corn" base in the `cookie-flavor` skill,
+**Status:** baked once, plain. Promising, but not ready to be a base (see Bake notes). If it bakes well, this becomes the "corn" base in the `cookie-flavor` skill,
 next to vanilla and chocolate. The skill stays unchanged until the bake notes below are filled in.
 
 ## Spread diagnosis
@@ -92,14 +92,38 @@ next to vanilla and chocolate. The skill stays unchanged until the bake notes be
 
 <!-- Fill in after baking: date, what happened, what to change next time. -->
 
+### 2026-12-31: dough stage (before baking)
+
+- Dough was very loose and crumbly. It had to be pushed together to form balls, which worked fine.
+- Made 12 balls at 3.8-4 oz (108-113 g), with about 2 oz (57 g) of dough left over.
+- All plain: no pecans on hand, so the pecan half was skipped. How the base holds mix-ins is still untested.
+
 | Check | Plain half | Pecan half |
 |-------|------------|------------|
-| Spread and height | | |
-| Texture (crumbly, gritty, chewy) | | |
-| Corn flavor | | |
-| Sweetness | | |
-| Butter leaking | | |
+| Spread and height | More spread than expected and very uneven on one tray; height stayed | Not baked |
+| Texture (crumbly, gritty, chewy) | Cornmeal crack and crumble came through; crunchy outside, soft and slightly raw inside | Not baked |
+| Corn flavor | Like a really good sugar cookie with cornmeal, but not "interesting" without add-ins | Not baked |
+| Sweetness | Not noted | Not baked |
+| Butter leaking | Some leaked and made a crispy edge | Not baked |
 
-**Change next time:**
+### Bake result (recorded 2027-01-01)
 
-**Ready to become the corn base?**
+- **Chill:** more than 2 hours, and overnight for the balls not baked the first day.
+- **Layers:** a hard, almost caramelized bottom, a hard cap that could be lifted off, and a soft inside.
+- **Same tray, different shapes:** of 6 cookies, one held a near-perfect mound, one spread a lot, and the
+  rest had crispy edges of different sizes.
+
+**Likely causes (not proven):**
+- *More spread overall:* no mix-ins. With the full 615 g, about 31% of each ball is mix-ins. These balls
+  were all dough, so each had roughly 45-50% more butter and sugar than the base cookie is built around.
+- *Uneven spread:* most likely butter lumps. Some were visible in the dough and were pushed in and covered
+  while forming the balls, but butter still leaked. Missing mix-ins would affect every cookie about
+  equally, so that alone doesn't explain it.
+
+**Change next time:** bake with mix-ins, and break up any butter bigger than a small pea before adding the
+eggs. Covering lumps afterward wasn't enough on this bake.
+
+**Flavor ideas, not decided:** freeze-dried blueberries or some kind of citrus. Freeze-dried fruit weighs
+very little, so the cookie may still need nuts or chips for structure.
+
+**Ready to become the corn base?** Not yet. It needs a good bake with mix-ins first.
